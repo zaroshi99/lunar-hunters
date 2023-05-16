@@ -4,3 +4,4 @@
 - 2023-05-15: reduce contract size
 - 2023-05-15: tweak gas limits in config
 - 2023-05-16: add whitelist merkle verification
+- 2023-05-16: document deployment steps
