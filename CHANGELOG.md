@@ -6,3 +6,4 @@
 - 2023-05-16: add whitelist merkle verification
 - 2023-05-16: document deployment steps
 - 2023-05-16: add frontend skeleton
+- 2023-05-17: bump dependency versions
