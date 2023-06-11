@@ -12,3 +12,4 @@
 - 2023-06-05: improve error handling in deploy script
 - 2023-06-08: configure hardhat network
 - 2023-06-11: fix mint logic edge case
+- 2023-06-11: optimize tokenURI loop
