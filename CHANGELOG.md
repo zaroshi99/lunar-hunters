@@ -14,3 +14,4 @@
 - 2023-06-11: fix mint logic edge case
 - 2023-06-11: optimize tokenURI loop
 - 2023-06-12: add metadata generation script
+- 2023-06-12: optimize tokenURI loop
