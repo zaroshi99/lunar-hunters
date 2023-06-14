@@ -16,3 +16,4 @@
 - 2023-06-12: add metadata generation script
 - 2023-06-12: optimize tokenURI loop
 - 2023-06-12: bump dependency versions
+- 2023-06-14: add pinata upload helper
