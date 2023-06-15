@@ -19,3 +19,4 @@
 - 2023-06-14: add pinata upload helper
 - 2023-06-14: update README with setup instructions
 - 2023-06-15: add initial project scaffold
+- 2023-06-15: fix mint logic edge case
