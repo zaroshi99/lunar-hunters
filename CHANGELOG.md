@@ -21,3 +21,4 @@
 - 2023-06-15: add initial project scaffold
 - 2023-06-15: fix mint logic edge case
 - 2023-06-15: refactor contract for gas efficiency
+- 2023-06-24: tweak gas limits in config
