@@ -22,3 +22,4 @@
 - 2023-06-15: fix mint logic edge case
 - 2023-06-15: refactor contract for gas efficiency
 - 2023-06-24: tweak gas limits in config
+- 2023-06-28: configure hardhat network
