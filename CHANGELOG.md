@@ -23,3 +23,4 @@
 - 2023-06-15: refactor contract for gas efficiency
 - 2023-06-24: tweak gas limits in config
 - 2023-06-28: configure hardhat network
+- 2023-06-28: add frontend skeleton
