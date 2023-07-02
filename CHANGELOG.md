@@ -26,3 +26,4 @@
 - 2023-06-28: add frontend skeleton
 - 2023-06-30: improve error handling in deploy script
 - 2023-07-02: add opensea metadata fields
+- 2023-07-02: update README with setup instructions
