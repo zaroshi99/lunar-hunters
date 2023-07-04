@@ -28,3 +28,4 @@
 - 2023-07-02: add opensea metadata fields
 - 2023-07-02: update README with setup instructions
 - 2023-07-02: improve error handling in deploy script
+- 2023-07-04: style landing page
