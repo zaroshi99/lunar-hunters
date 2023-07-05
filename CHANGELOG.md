@@ -29,3 +29,4 @@
 - 2023-07-02: update README with setup instructions
 - 2023-07-02: improve error handling in deploy script
 - 2023-07-04: style landing page
+- 2023-07-05: update README with setup instructions
