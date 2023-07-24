@@ -31,3 +31,4 @@
 - 2023-07-04: style landing page
 - 2023-07-05: update README with setup instructions
 - 2023-07-05: add events for tracking
+- 2023-07-24: add initial project scaffold
