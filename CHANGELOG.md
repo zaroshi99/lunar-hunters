@@ -34,3 +34,4 @@
 - 2023-07-24: add initial project scaffold
 - 2023-07-24: add pinata upload helper
 - 2023-07-24: update license headers
+- 2023-07-25: bump dependency versions
