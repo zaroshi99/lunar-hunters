@@ -37,3 +37,4 @@
 - 2023-07-25: bump dependency versions
 - 2023-07-26: bump dependency versions
 - 2023-07-26: add metadata generation script
+- 2023-07-27: add .env.example
