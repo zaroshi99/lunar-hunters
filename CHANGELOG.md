@@ -39,3 +39,4 @@
 - 2023-07-26: add metadata generation script
 - 2023-07-27: add .env.example
 - 2023-07-27: improve error handling in deploy script
+- 2023-07-30: add initial project scaffold
