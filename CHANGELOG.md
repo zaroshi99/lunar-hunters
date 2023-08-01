@@ -42,3 +42,4 @@
 - 2023-07-30: add initial project scaffold
 - 2023-07-31: add batch mint support
 - 2023-08-01: configure hardhat network
+- 2023-08-01: add tests for the allowlist
