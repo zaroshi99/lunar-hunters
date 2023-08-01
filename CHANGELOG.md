@@ -43,3 +43,4 @@
 - 2023-07-31: add batch mint support
 - 2023-08-01: configure hardhat network
 - 2023-08-01: add tests for the allowlist
+- 2023-08-01: update README with setup instructions
