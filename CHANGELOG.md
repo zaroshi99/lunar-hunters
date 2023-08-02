@@ -46,3 +46,4 @@
 - 2023-08-01: update README with setup instructions
 - 2023-08-02: tweak gas limits in config
 - 2023-08-02: add collection config
+- 2023-08-02: document deployment steps
