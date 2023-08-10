@@ -50,3 +50,4 @@
 - 2023-08-07: tweak gas limits in config
 - 2023-08-08: update contract compiler
 - 2023-08-08: refactor contract for gas efficiency
+- 2023-08-10: add initial project scaffold
