@@ -52,3 +52,4 @@
 - 2023-08-08: refactor contract for gas efficiency
 - 2023-08-10: add initial project scaffold
 - 2023-08-10: add opensea metadata fields
+- 2023-08-13: reduce contract size
