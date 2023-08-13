@@ -53,3 +53,4 @@
 - 2023-08-10: add initial project scaffold
 - 2023-08-10: add opensea metadata fields
 - 2023-08-13: reduce contract size
+- 2023-08-13: clean up unused imports
