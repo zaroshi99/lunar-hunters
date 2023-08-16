@@ -55,3 +55,4 @@
 - 2023-08-13: reduce contract size
 - 2023-08-13: clean up unused imports
 - 2023-08-13: document deployment steps
+- 2023-08-16: configure hardhat network
