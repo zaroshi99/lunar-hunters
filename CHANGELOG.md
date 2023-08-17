@@ -58,3 +58,4 @@
 - 2023-08-16: configure hardhat network
 - 2023-08-17: improve error handling in deploy script
 - 2023-08-17: add frontend skeleton
+- 2023-08-17: improve error handling in deploy script
