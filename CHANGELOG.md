@@ -56,3 +56,4 @@
 - 2023-08-13: clean up unused imports
 - 2023-08-13: document deployment steps
 - 2023-08-16: configure hardhat network
+- 2023-08-17: improve error handling in deploy script
